@@ -9,7 +9,7 @@ It takes a PDF financial report as input, runs it through a team of agents (Anal
 ### 1. Clone Repository
 
 ```sh
-git clone https://github.com/<your-username>/financial-doc-analyzer.git
+git clone https://github.com/shaun-thomas-25/financial-document-analyzer.git
 cd financial-doc-analyzer
 ```
 
